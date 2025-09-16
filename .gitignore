@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Django
+media/
+staticfiles/
+.env
+
+# Node.js / frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# IDE / editor
+.vscode/
+.idea/
+.DS_Store
+*.swp
